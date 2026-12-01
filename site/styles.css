@@ -1798,3 +1798,20 @@
 .join-guidance ul{padding-left:22px;margin:0 0 18px}
 .join-guidance li{padding-left:5px;margin:8px 0}
 .funding-first a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Give the leading award time to be read before the news rail moves. */
+.hero-news-marquee-track--cards{animation-delay:12s}
+.hero-news-horizontal-card[href="#news-james-ddm-award"]{
+  background:#e5f2fb;
+  border:2px solid #1976ae;
+}
+.hero-news-horizontal-card[href="#news-james-ddm-award"]>strong{
+  font-weight:600;
+  color:#0b2d4b;
+}
+.hero-news-marquee:focus-within .hero-news-marquee-track{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+  .hero-news-marquee--cards{overflow-x:auto}
+  .hero-news-marquee-track--cards{animation:none}
+  .hero-news-horizontal-card[aria-hidden="true"]{display:none}
+}
